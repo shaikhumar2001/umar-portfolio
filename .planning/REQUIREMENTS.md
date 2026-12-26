@@ -12,13 +12,13 @@
 
 ## Work and About
 
-- [ ] **WORK-03**: Feature Baduku Matrimony (https://badukumatrimony.com/) first, built with Sunrise Studios for Shri Laxmi Venkateshwara Matrimony with server-side Sharp watermarking, local object storage and Docker. Tags: Next.js, TypeScript, SQLite, Sharp, Docker.
-- [ ] **WORK-04**: Feature Sunrise Studios (https://sunrisestudios.in/) second, covering co-development, containerized website, VPS, Docker, GitHub setup and domain/DNS ownership. Tags: Next.js, SQLite, Docker, Linux VPS, DNS / IT Ops. Both featured links open in a new tab with noopener noreferrer. Both cards support real screenshots with stable aspect ratios and CSS browser-frame fallbacks.
-- [ ] **WORK-05**: Present two non-linked private production systems: Enterprise Management Backend (Django REST, WebSockets, Daphne/Uvicorn, Redis, Nginx, Gunicorn, systemd, Ubuntu VPS, 99.9% uptime scoped to this engagement); User Onboarding & Auth (Next.js, React, TypeScript, JWT, HTTP cookies, Server Actions, role-based access).
-- [ ] **WORK-06**: Label Madrasa Space and Fahma Academia In Development without live links. Describe Madrasa Space as a multi-tenant LMS with admin/instructor/student portals, billing and institute sites on Cloudflare R2. Describe Fahma Academia as a lightweight educational app with Next.js, SQLite and Cloudflare R2.
-- [ ] **COPY-05**: Organize the stack into Front End (Next.js, React, TypeScript, JavaScript, HTML5, CSS3), Back End (Python, Django, DRF, Flask, Node.js, Express), Data & Storage (PostgreSQL, MySQL, SQLite, MongoDB, Redis, Cloudflare R2, local object storage), Infrastructure & DevOps (Linux/Ubuntu VPS, Docker, Compose, Nginx, Gunicorn, systemd, domains/DNS, Git/GitHub), and Web, SEO & Quality (REST, WebSockets, Daphne/Uvicorn, JWT, technical SEO, Search Console, GBP, pytest, Jest).
-- [ ] **COPY-06**: Rewrite About around maintainability, hosting costs, reliability and direct communication. Use quick facts for worldwide remote from Dharwad, 99.9% uptime scoped to the cited engagement, best fit (startups, agencies, schools and growing businesses), and fixed-scope work/MVPs/monthly retainers. Omit degree filler, recruiter language, start year and certificates.
-- [ ] **IMG-02**: Use the supplied 1365 × 2048 JPEG at C:/Users/umar/Pictures/umar-image/umar-image-1.jpg. Create responsive WebP assets, frame with aspect ratio, palette-aligned border/shadow, top-aligned cover, lazy loading and descriptive alt text. Only deterministic background removal if needed, with no generative alteration of Umar’s likeness.
+- [x] **WORK-03**: Feature Baduku Matrimony (https://badukumatrimony.com/) first, built with Sunrise Studios for Shri Laxmi Venkateshwara Matrimony with server-side Sharp watermarking, local object storage and Docker. Tags: Next.js, TypeScript, SQLite, Sharp, Docker.
+- [x] **WORK-04**: Feature Sunrise Studios (https://sunrisestudios.in/) second, covering co-development, containerized website, VPS, Docker, GitHub setup and domain/DNS ownership. Tags: Next.js, SQLite, Docker, Linux VPS, DNS / IT Ops. Both featured links open in a new tab with noopener noreferrer. Both cards support real screenshots with stable aspect ratios and CSS browser-frame fallbacks.
+- [x] **WORK-05**: Present two non-linked private production systems: Enterprise Management Backend (Django REST, WebSockets, Daphne/Uvicorn, Redis, Nginx, Gunicorn, systemd, Ubuntu VPS, 99.9% uptime scoped to this engagement); User Onboarding & Auth (Next.js, React, TypeScript, JWT, HTTP cookies, Server Actions, role-based access).
+- [x] **WORK-06**: Label Madrasa Space and Fahma Academia In Development without live links. Describe Madrasa Space as a multi-tenant LMS with admin/instructor/student portals, billing and institute sites on Cloudflare R2. Describe Fahma Academia as a lightweight educational app with Next.js, SQLite and Cloudflare R2.
+- [x] **COPY-05**: Organize the stack into Front End (Next.js, React, TypeScript, JavaScript, HTML5, CSS3), Back End (Python, Django, DRF, Flask, Node.js, Express), Data & Storage (PostgreSQL, MySQL, SQLite, MongoDB, Redis, Cloudflare R2, local object storage), Infrastructure & DevOps (Linux/Ubuntu VPS, Docker, Compose, Nginx, Gunicorn, systemd, domains/DNS, Git/GitHub), and Web, SEO & Quality (REST, WebSockets, Daphne/Uvicorn, JWT, technical SEO, Search Console, GBP, pytest, Jest).
+- [x] **COPY-06**: Rewrite About around maintainability, hosting costs, reliability and direct communication. Use quick facts for worldwide remote from Dharwad, 99.9% uptime scoped to the cited engagement, best fit (startups, agencies, schools and growing businesses), and fixed-scope work/MVPs/monthly retainers. Omit degree filler, recruiter language, start year and certificates.
+- [x] **IMG-02**: Use the supplied 1365 × 2048 JPEG at C:/Users/umar/Pictures/umar-image/umar-image-1.jpg. Create responsive WebP assets, frame with aspect ratio, palette-aligned border/shadow, top-aligned cover, lazy loading and descriptive alt text. Only deterministic background removal if needed, with no generative alteration of Umar’s likeness.
 
 ## Release verification
 
@@ -36,12 +36,12 @@
 | COPY-04 | Phase 4 | Complete |
 | CNT-04 | Phase 4 | Complete |
 | CNT-05 | Phase 4 | Complete |
-| WORK-03 | Phase 5 | Pending |
-| WORK-04 | Phase 5 | Pending |
-| WORK-05 | Phase 5 | Pending |
-| WORK-06 | Phase 5 | Pending |
-| COPY-05 | Phase 5 | Pending |
-| COPY-06 | Phase 5 | Pending |
-| IMG-02 | Phase 5 | Pending |
+| WORK-03 | Phase 5 | Complete |
+| WORK-04 | Phase 5 | Complete |
+| WORK-05 | Phase 5 | Complete |
+| WORK-06 | Phase 5 | Complete |
+| COPY-05 | Phase 5 | Complete |
+| COPY-06 | Phase 5 | Complete |
+| IMG-02 | Phase 5 | Complete |
 | QA-03 | Phase 6 | Pending |
 | QA-04 | Phase 6 | Pending |

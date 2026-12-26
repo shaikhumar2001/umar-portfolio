@@ -5,7 +5,7 @@
 This milestone supersedes the unstarted v1.0 plan preserved in Git history.
 
 - [x] **Phase 4: Vanilla foundation, positioning and contact** (completed 2026-12-26)
-- [ ] **Phase 5: Work, stack and About**
+- [x] **Phase 5: Work, stack and About** (completed 2026-12-26)
 - [ ] **Phase 6: Release verification**
 
 Before closing each phase, record zero browser console errors and zero horizontal overflow at 375px, 768px, and 1280px. Verify semantic HTML, landmark and heading structure, keyboard interaction, focus, explicit field labels, the WhatsApp destination, and loading, confirmed success, and error feedback from the static form. See [AGENTS.md](../AGENTS.md).
@@ -41,10 +41,10 @@ Plans:
 3. The technical toolkit and client-facing About copy match the approved brief. The supplied portrait renders clearly across target widths and preserves Umar's likeness.
 4. All shared phase verification gates pass again.
 
-**Plans:** 1 plan
+**Plans:** 1/1 plans complete
 
 Plans:
-- [ ] 05-01: Expand the work portfolio and technology stack, integrate the About portrait, and verify the page.
+- [x] 05-01: Expand the work portfolio and technology stack, integrate the About portrait, and verify the page.
 
 ### Phase 6: Release verification
 
@@ -64,5 +64,5 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 | --- | --- | --- | --- |
 | 4. Vanilla foundation, positioning and contact | 1/1 | Complete    | 2026-12-26 |
-| 5. Work, stack and About | 0/1 | Ready to execute | - |
+| 5. Work, stack and About | 1/1 | Complete    | 2026-12-26 |
 | 6. Release verification | 0/TBD | Not started | - |
