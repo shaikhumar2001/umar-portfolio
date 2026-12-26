@@ -45,7 +45,7 @@ Last activity: 2026-12-26 — Configured Vercel static hosting
 
 - Phase 4 live inquiry receipt confirmed.
 
-- GitHub Pages serves the project. Configure its custom domain and DNS for shaikhumar.dev, then verify HTTPS, deployed assets, metadata and crawl directives.
+- Vercel is configured in vercel.json. Import the repository, add shaikhumar.dev to the Vercel project, and apply the DNS records Vercel provides. Verify HTTPS, deployed assets, metadata and crawl directives before closing Phase 6.
 
 ## Session Continuity
 
