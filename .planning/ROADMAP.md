@@ -85,6 +85,6 @@ Plans:
 3. Only the two approved shipped projects link externally with safe new-tab attributes. In-development projects remain unlinked.
 4. Semantic headings, keyboard navigation, console and overflow checks pass at 375px, 768px and 1280px.
 
-**Plans:** 1 plan
+**Plans:** 1/1 plans complete
 
-- [ ] 07-01: Add the Experience timeline and verify the served site.
+- [x] 07-01: Add the Experience timeline and verify the served site.
