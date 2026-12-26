@@ -25,7 +25,7 @@
     }
   });
   window.addEventListener('resize', function () {
-    if (window.innerWidth > 760) setMenu(false);
+    if (window.innerWidth > 900) setMenu(false);
   });
 
   if ('IntersectionObserver' in window) {

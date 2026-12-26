@@ -119,7 +119,7 @@ p{margin:0 0 1em}
   .g3{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:repeat(2,1fr)}
 }
-@media (max-width:760px){
+@media (max-width:900px){
   .menu-btn{display:block}
   .nav{position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.25rem 1.2rem;display:none}
   .nav.open{display:flex}
@@ -150,7 +150,7 @@ p{margin:0 0 1em}
 .footer nav{display:flex;flex-wrap:wrap;gap:1rem}
 .hero-grid>*,.contact-grid>*,.grid>*,.about>*{min-width:0}
 .case-head,.links,.form{overflow-wrap:anywhere}
-@media(max-width:760px){
+@media(max-width:900px){
   html:not(.js-ready) .bar{flex-wrap:wrap}
   html:not(.js-ready) .menu-btn{display:none}
   html:not(.js-ready) .nav{display:flex;position:static;width:100%}
@@ -225,3 +225,64 @@ p{margin:0 0 1em}
 @media (max-width: 560px) {
   .stack { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Engineering experience */
+.experience-eyebrow {
+  color: var(--blue);
+  font-weight: 600;
+  font-size: .9rem;
+  margin-bottom: .6rem;
+}
+.experience-intro { max-width: 76ch; }
+.experience-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 2rem;
+  position: relative;
+  display: grid;
+  gap: 1.2rem;
+}
+.experience-timeline::before {
+  content: "";
+  position: absolute;
+  left: .45rem;
+  top: 1.5rem;
+  bottom: 1.5rem;
+  width: 2px;
+  background: var(--line);
+}
+.experience-timeline > li { position: relative; min-width: 0; }
+.experience-timeline > li::before {
+  content: "";
+  position: absolute;
+  left: -1.9rem;
+  top: 1.45rem;
+  width: 13px;
+  height: 13px;
+  border: 2px solid var(--paper);
+  border-radius: 50%;
+  background: var(--blue);
+  box-shadow: 0 0 0 1px var(--blue);
+}
+.experience-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: clamp(1.2rem, 3vw, 1.8rem);
+}
+.experience-tag {
+  display: inline-block;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--ink);
+  font-weight: 600;
+  font-size: .88rem;
+  padding: .2rem .65rem;
+  margin-bottom: .8rem;
+}
+.experience-meta { color: var(--muted); margin: .5rem 0 1rem; }
+.experience-card ul { margin: 0; padding-left: 1.3rem; color: var(--muted); }
+.experience-card li + li { margin-top: .4rem; }
+.experience-card a { color: var(--blue-d); font-weight: 600; }
+.experience-development { font-weight: 600; }
