@@ -69,3 +69,20 @@ Plans:
 | 4. Vanilla foundation, positioning and contact | 1/1 | Complete    | 2026-12-26 |
 | 5. Work, stack and About | 1/1 | Complete    | 2026-12-26 |
 | 6. Release verification | 1/1 | Complete | 2026-12-26 |
+
+## Follow-up
+
+### Phase 7: Industry Experience
+
+**Goal:** Add a client-focused engineering track record between Selected Work and Process, using the three roles supplied in the follow-up brief.
+
+**Depends on:** Phase 6
+
+**Success criteria**
+
+1. The section presents the three supplied roles with their dates, context, trust tags and engineering ownership evidence. Work remains focused on products.
+2. The sticky navigation links to Experience and works on desktop and mobile. Section backgrounds alternate and anchor navigation clears the header.
+3. Only the two approved shipped projects link externally with safe new-tab attributes. In-development projects remain unlinked.
+4. Semantic headings, keyboard navigation, console and overflow checks pass at 375px, 768px and 1280px.
+
+**Plans:** To be created after discussion.
