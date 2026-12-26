@@ -57,7 +57,10 @@ Plans:
 2. The approved project and contact links, canonical and social metadata, and host-specific domain configuration work as specified.
 3. A controlled submission verifies loading, endpoint-confirmed success, and recoverable failure. The released files conform to the technology and content guardrails.
 
-**Plans:** TBD
+**Plans:** 1 plan
+
+Plans:
+- [ ] 06-01: Verify responsive release, contact and hosting configuration.
 
 ## Progress
 
@@ -65,4 +68,4 @@ Plans:
 | --- | --- | --- | --- |
 | 4. Vanilla foundation, positioning and contact | 1/1 | Complete    | 2026-12-26 |
 | 5. Work, stack and About | 1/1 | Complete    | 2026-12-26 |
-| 6. Release verification | 0/TBD | Not started | - |
+| 6. Release verification | 0/1 | Ready to execute | - |
