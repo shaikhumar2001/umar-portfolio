@@ -286,3 +286,37 @@ p{margin:0 0 1em}
 .experience-card li + li { margin-top: .4rem; }
 .experience-card a { color: var(--blue-d); font-weight: 600; }
 .experience-development { font-weight: 600; }
+
+/* Portraits retain their original proportions within the site frames. */
+.hero-visual {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 1rem;
+}
+.hero-portrait {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  background: var(--soft);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+.hero-visual .layers li:nth-child(n) { margin-inline: 0; padding: .65rem .75rem; }
+.browser-preview { aspect-ratio: auto; }
+.browser-preview img { display: block; width: 100%; height: auto; }
+@media (max-width: 960px) {
+  .hero-visual { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); max-width: 650px; }
+  .hero-portrait { max-width: 320px; width: 100%; }
+}
+@media (max-width: 560px) {
+  .hero-visual { grid-template-columns: minmax(0, 1fr); }
+  .hero-portrait { max-width: 240px; justify-self: center; }
+}

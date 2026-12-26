@@ -1,5 +1,7 @@
 # Project guardrails for shaikhumar.dev
 
+- Personal brand name is **Shaikh Umar**. Use it consistently in public copy and metadata.
+
 ## Technology
 
 - Build the portfolio with vanilla HTML5, CSS3, and ES6+ JavaScript. The entry files are `index.html`, `style.css`, and `script.js`.
