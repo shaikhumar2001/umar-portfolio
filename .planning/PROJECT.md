@@ -43,12 +43,12 @@ v1.1 supersedes the unstarted v1.0 plan. Phases 1–3 are retained in Git histor
 
 ## Context
 
-[AGENTS.md](../AGENTS.md) is the primary project brief. The [codebase map](codebase/ARCHITECTURE.md) records the existing implementation. The baseline has a script filename mismatch, a mail-client form flow, and no tracked portrait or hosting configuration.
+[AGENTS.md](../AGENTS.md) is the primary project brief. The [codebase map](codebase/ARCHITECTURE.md) records the original implementation. The current site includes the Formspree contact flow, responsive portrait and static Vercel configuration.
 
 ## Constraints
 
 - Site provenance is limited to supplied or verified facts and assets.
-- The canonical domain is `https://shaikhumar.dev`. GitHub Pages requires the matching hostname in `CNAME` if selected.
+- The canonical domain is `https://shaikhumar.dev`. Vercel is the selected host. Add the domain in the Vercel project and apply the DNS records Vercel provides.
 - Static form transport must work from a browser and confirm the result from an authorized endpoint.
 
 ## Key Decisions
@@ -56,6 +56,7 @@ v1.1 supersedes the unstarted v1.0 plan. Phases 1–3 are retained in Git histor
 | Decision | Rationale | Outcome |
 |---|---|---|
 | Use a vanilla static site | Required by the brief | Locked |
+| Deploy on Vercel | Serve the repository root without a build step | Configured locally, deployment pending |
 | Use only supplied shipped project URLs | Preserve accurate work status | Locked |
 | Implement shared contact prerequisites in Phase 1 | All phase closures require a working contact flow | Planned |
 | Use Graphify alongside the source review | Keep a queryable source graph and a human-readable codebase map | Enabled |
