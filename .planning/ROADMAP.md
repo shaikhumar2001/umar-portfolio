@@ -88,3 +88,19 @@ Plans:
 **Plans:** 1/1 plans complete
 
 - [x] 07-01: Add the Experience timeline and verify the served site.
+
+### Phase 8: Visual Contrast and Icons
+
+**Goal** Give the page stronger visual hierarchy and use icons to clarify services, links and contact actions.
+
+**Depends on** Phase 7
+
+**Success criteria**
+
+1. Navy and blue accents distinguish key areas and actions while preserving the blueprint style and portrait-only hero column.
+2. A small, consistent set of locally hosted icons supports recognizable actions and content. Visible labels remain available and interactions retain accessible names and focus indicators.
+3. The static stack and approved destinations are preserved. The served site passes the verification gates in AGENTS.md.
+
+**Plans** 1 plan
+
+- [ ] 08-01 — Improve color hierarchy, add relevant icons and verify the served site.
