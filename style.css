@@ -136,3 +136,22 @@ p{margin:0 0 1em}
   html{scroll-behavior:auto}
   .layers li{animation:none}
 }
+
+/* Form feedback and responsive navigation */
+.form label{margin-bottom:.35rem}
+.form [hidden]{display:none}
+.form [aria-invalid=true]{border-color:#b42318}
+.form button:disabled{opacity:.7;cursor:wait}
+.form .note,.form .form-fallback{color:var(--muted);margin:0}
+.form .note[data-state=error]{color:#a51d16}
+.form .note[data-state=success]{color:#087454}
+.form-fallback{font-size:.9rem}
+.footer .wrap{justify-content:space-between}
+.footer nav{display:flex;flex-wrap:wrap;gap:1rem}
+.hero-grid>*,.contact-grid>*,.grid>*,.about>*{min-width:0}
+.case-head,.links,.form{overflow-wrap:anywhere}
+@media(max-width:760px){
+  html:not(.js-ready) .bar{flex-wrap:wrap}
+  html:not(.js-ready) .menu-btn{display:none}
+  html:not(.js-ready) .nav{display:flex;position:static;width:100%}
+}
