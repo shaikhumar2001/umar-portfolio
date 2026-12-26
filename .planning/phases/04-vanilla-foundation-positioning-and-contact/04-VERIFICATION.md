@@ -14,7 +14,7 @@ The browser check temporarily disabled body overflow masking. Mobile menu keyboa
 
 ## Form verification
 
-Intercepted synthetic submissions passed for accepted JSON, rejected JSON, malformed responses, network failure and timeout. The native JavaScript-disabled POST was intercepted and passed. No real submissions occurred during those checks.
+Intercepted synthetic submissions passed for accepted JSON, rejected JSON, malformed responses, network failure and timeout. Loading state, honeypot suppression and duplicate in-flight suppression passed. The native JavaScript-disabled POST was intercepted and passed. No real submissions occurred during those checks.
 
 One authorized live browser POST to the supplied Formspree endpoint returned an accepted response and the page displayed success. The user will confirm receipt in Formspree or the notification inbox. Receipt remains pending.
 
