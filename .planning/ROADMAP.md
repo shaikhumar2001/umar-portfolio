@@ -101,6 +101,6 @@ Plans:
 2. A small, consistent set of locally hosted icons supports recognizable actions and content. Visible labels remain available and interactions retain accessible names and focus indicators.
 3. The static stack and approved destinations are preserved. The served site passes the verification gates in AGENTS.md.
 
-**Plans** 1 plan
+**Plans** 1/1 plans complete
 
-- [ ] 08-01 — Improve color hierarchy, add relevant icons and verify the served site.
+- [x] 08-01 — Improve color hierarchy, add relevant icons and verify the served site.
