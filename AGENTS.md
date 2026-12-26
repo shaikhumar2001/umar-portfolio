@@ -31,3 +31,7 @@ Before marking any implementation phase complete, serve the site and verify all 
 - Explicit `label[for]` associations with a matching unique `id` on every form input, select, and textarea.
 - A working `wa.me` link and working loading, success, and error states for static form submission.
 - Semantic HTML and accessible keyboard interaction, focus, headings, landmarks, and form feedback.
+
+## Interactive GSD decisions
+
+When a GSD discussion asks the user to choose a layout, scope, or other decision, wait for the user's explicit answer before continuing dependent work. Never treat elapsed time, a recommended option, or a preselected option as consent. If no answer arrives, keep the question pending and resume when the user responds.
