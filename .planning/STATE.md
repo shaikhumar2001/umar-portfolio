@@ -4,11 +4,11 @@ milestone: v1.1
 milestone_name: Freelance Client Edition
 current_phase: 6
 current_phase_name: Release verification
-status: awaiting_deployment
-stopped_at: Phase 6 local verification complete, Vercel deployment pending
-last_updated: "2026-12-26T04:26:20Z"
+status: awaiting_canonical_redirect
+stopped_at: Live Vercel verification found apex redirects to www
+last_updated: "2026-12-26T04:51:59Z"
 last_activity: 2026-12-26
-last_activity_desc: Configured static Vercel deployment
+last_activity_desc: Verified live Vercel deployment and identified canonical redirect mismatch
 state_head: bca72f6f8f074de3044dcc8babae5fefe137825c
 progress:
   total_phases: 3
@@ -31,8 +31,8 @@ See [PROJECT.md](PROJECT.md) and [AGENTS.md](../AGENTS.md).
 
 Phase: 6 (Release verification) — LOCAL CHECKS PASSED
 Plan: 06-01 verified locally
-Status: Awaiting Vercel deployment and custom-domain verification
-Last activity: 2026-12-26 — Configured Vercel static hosting
+Status: Live deployment verified, canonical redirect correction pending
+Last activity: 2026-12-26 — Verified live Vercel deployment
 
 
 ## Accumulated Context
@@ -45,11 +45,11 @@ Last activity: 2026-12-26 — Configured Vercel static hosting
 
 - Phase 4 live inquiry receipt confirmed.
 
-- Vercel is configured in vercel.json. Import the repository, add shaikhumar.dev to the Vercel project, and apply the DNS records Vercel provides. Verify HTTPS, deployed assets, metadata and crawl directives before closing Phase 6.
+- Live Vercel deployment works. Configure www.shaikhumar.dev to redirect to shaikhumar.dev, then verify the canonical redirect before closing Phase 6.
 
 ## Session Continuity
 
-Stopped at: Phase 6 local verification passed, Vercel deployment pending
+Stopped at: Live Vercel verification complete, canonical redirect correction pending
 Resume file: None
 
 ### Quick Tasks Completed

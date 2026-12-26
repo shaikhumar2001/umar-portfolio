@@ -43,3 +43,14 @@ The owner needs to configure the GitHub Pages custom domain and DNS, then verify
 ## Reproduction
 
 Serve the repository with python -m http.server 4173 --bind 127.0.0.1. Open the served site in Chromium at the three widths above, disable body overflow masking for measurements, and inspect console output, form labels, keyboard focus, image loading and computed styles. Intercept Formspree requests before navigation when testing form states. Run node --check script.js and git diff --check bca72f6. Check the public domain and robots.txt with GET requests.
+
+## Live Vercel verification — 2026-12-26
+
+- HTTPS returned 308 from the apex to www, and the www site returned 200 from Vercel.
+- The deployed HTML, CSS and JavaScript match the local files after newline normalization. Both WebP portraits match byte for byte and return 200.
+- Browser checks at 375px, 768px and 1280px found no horizontal overflow or console errors. Mobile navigation opened and closed correctly, and the portrait loaded in the About section.
+- The canonical and Open Graph URLs still point to the apex domain. Configure Vercel to serve the apex and redirect www to it to align the public URL with the metadata and project brief.
+- robots.txt returned 404. No robots file was published. This does not itself block crawling.
+- Form labels, Formspree action and WhatsApp links were verified in the live DOM. No additional inquiry was sent. The owner confirmed receipt during Phase 4.
+
+Release closure remains pending the canonical domain redirect check.
