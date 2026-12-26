@@ -4,7 +4,7 @@
 
 This milestone supersedes the unstarted v1.0 plan preserved in Git history.
 
-- [ ] **Phase 4: Vanilla foundation, positioning and contact**
+- [x] **Phase 4: Vanilla foundation, positioning and contact** (completed 2026-12-26)
 - [ ] **Phase 5: Work, stack and About**
 - [ ] **Phase 6: Release verification**
 
@@ -24,10 +24,10 @@ Before closing each phase, record zero browser console errors and zero horizonta
 3. Visitors can reach the approved contact destinations and submit an inquiry through a configured static endpoint with accessible validation and completion states, including helpful fallback links on failure.
 4. All shared phase verification gates pass.
 
-**Plans:** 1 plan
+**Plans:** 1/1 plans complete
 
 Plans:
-- [ ] 04-01: Implement and verify the static foundation, SEO and inquiry flow.
+- [x] 04-01: Implement and verify the static foundation, SEO and inquiry flow.
 
 ### Phase 5: Work, stack and About
 
@@ -60,6 +60,6 @@ Plans:
 
 | Phase | Plans Complete | Status | Completed |
 | --- | --- | --- | --- |
-| 4. Vanilla foundation, positioning and contact | 0/1 | Ready to execute | - |
+| 4. Vanilla foundation, positioning and contact | 1/1 | Complete    | 2026-12-26 |
 | 5. Work, stack and About | 0/TBD | Not started | - |
 | 6. Release verification | 0/TBD | Not started | - |
