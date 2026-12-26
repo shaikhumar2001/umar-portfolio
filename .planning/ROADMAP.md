@@ -6,7 +6,7 @@ This milestone supersedes the unstarted v1.0 plan preserved in Git history.
 
 - [x] **Phase 4: Vanilla foundation, positioning and contact** (completed 2026-12-26)
 - [x] **Phase 5: Work, stack and About** (completed 2026-12-26)
-- [ ] **Phase 6: Release verification**
+- [x] **Phase 6: Release verification** (completed 2026-12-26)
 
 Before closing each phase, record zero browser console errors and zero horizontal overflow at 375px, 768px, and 1280px. Verify semantic HTML, landmark and heading structure, keyboard interaction, focus, explicit field labels, the WhatsApp destination, and loading, confirmed success, and error feedback from the static form. See [AGENTS.md](../AGENTS.md).
 
@@ -57,10 +57,10 @@ Plans:
 2. The approved project and contact links, canonical and social metadata, and host-specific domain configuration work as specified.
 3. A controlled submission verifies loading, endpoint-confirmed success, and recoverable failure. The released files conform to the technology and content guardrails.
 
-**Plans:** 1 plan
+**Plans:** 1/1 plans complete
 
 Plans:
-- [ ] 06-01: Verify responsive release, contact and hosting configuration.
+- [x] 06-01: Verify responsive release, contact and hosting configuration.
 
 ## Progress
 
@@ -68,4 +68,4 @@ Plans:
 | --- | --- | --- | --- |
 | 4. Vanilla foundation, positioning and contact | 1/1 | Complete    | 2026-12-26 |
 | 5. Work, stack and About | 1/1 | Complete    | 2026-12-26 |
-| 6. Release verification | 0/1 | Ready to execute | - |
+| 6. Release verification | 1/1 | Complete | 2026-12-26 |

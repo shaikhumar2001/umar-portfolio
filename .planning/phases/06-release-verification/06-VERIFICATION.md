@@ -54,3 +54,13 @@ Serve the repository with python -m http.server 4173 --bind 127.0.0.1. Open the 
 - Form labels, Formspree action and WhatsApp links were verified in the live DOM. No additional inquiry was sent. The owner confirmed receipt during Phase 4.
 
 Release closure remains pending the canonical domain redirect check.
+
+## Canonical redirect confirmed — 2026-12-26
+
+- https://shaikhumar.dev/ returned 200 directly from Vercel.
+- https://www.shaikhumar.dev/ returned 308 to https://shaikhumar.dev/.
+- HTTP apex redirected to HTTPS. CSS, JavaScript and portrait returned 200.
+- The canonical and Open Graph URLs matched the apex. The browser loaded the portrait and reported no console errors.
+- Earlier viewport checks and the confirmed Phase 4 inquiry remain valid. No additional inquiry was sent.
+
+Phase 6 verification passed.

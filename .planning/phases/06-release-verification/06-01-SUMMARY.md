@@ -1,12 +1,14 @@
 ---
 phase: 06-release-verification
 plan: "01"
-status: verified_locally
+status: complete
 requirements: [QA-03, QA-04]
 ---
 
 # Phase 6 Summary
 
-Verified the static release in Chromium at 375px, 768px and 1280px. All local viewport, accessibility, portrait, link and intercepted form checks passed. Added the GitHub Pages CNAME after confirming the repository serves a Pages project site, and removed an unverified response-time promise.
+Release verification passed locally and on Vercel. The site serves directly at https://shaikhumar.dev/ and www redirects to the canonical domain with HTTP 308.
 
-The custom domain currently serves a Hostinger parked page with crawling blocked. DNS and GitHub Pages custom-domain setup remain outstanding. See [06-VERIFICATION.md](06-VERIFICATION.md) for evidence and the deployment checks required before release closure.
+Browser checks passed at 375px, 768px and 1280px. The deployed files match the local source, the portrait loads, and metadata points to the canonical domain. Form behavior was verified locally and the owner confirmed the earlier controlled inquiry.
+
+See [06-VERIFICATION.md](06-VERIFICATION.md) for evidence.

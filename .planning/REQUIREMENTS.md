@@ -22,8 +22,8 @@
 
 ## Release verification
 
-- [ ] **QA-03**: Verify the served release at 375, 768 and 1280 px for zero console errors and horizontal overflow, semantic landmarks and headings, keyboard/focus accessibility, field labels and a crisp undistorted portrait.
-- [ ] **QA-04**: Verify approved live project links and new-tab security, no live links on private or in-development work, canonical/social and host metadata, exact contact destinations, and real static form loading, confirmed success and recoverable failure. Verify vanilla delivery and guardrail-compliant copy.
+- [x] **QA-03**: Verify the served release at 375, 768 and 1280 px for zero console errors and horizontal overflow, semantic landmarks and headings, keyboard/focus accessibility, field labels and a crisp undistorted portrait.
+- [x] **QA-04**: Verify approved live project links and new-tab security, no live links on private or in-development work, canonical/social and host metadata, exact contact destinations, and real static form loading, confirmed success and recoverable failure. Verify vanilla delivery and guardrail-compliant copy.
 
 ## Traceability
 
@@ -43,5 +43,5 @@
 | COPY-05 | Phase 5 | Complete |
 | COPY-06 | Phase 5 | Complete |
 | IMG-02 | Phase 5 | Complete |
-| QA-03 | Phase 6 | Pending |
-| QA-04 | Phase 6 | Pending |
+| QA-03 | Phase 6 | Complete |
+| QA-04 | Phase 6 | Complete |
