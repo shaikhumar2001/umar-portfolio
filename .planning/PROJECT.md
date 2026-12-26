@@ -8,6 +8,18 @@ Umar's freelance engineering portfolio helps prospective clients understand what
 
 A qualified client can assess Umar's work from credible evidence and reliably send a project inquiry.
 
+## Current Milestone: v1.1 Freelance Client Edition
+
+**Goal:** Upgrade the existing static portfolio for freelance clients at https://shaikhumar.dev while preserving its engineering blueprint visual design.
+
+**Target features:**
+
+- Vanilla foundation, client positioning, metadata, and accessible form and WhatsApp conversion.
+- Six work entries grouped by verification status, featured screenshot slots, updated toolkit and About with the supplied JPEG.
+- Release verification across the required widths and both contact routes.
+
+v1.1 supersedes the unstarted v1.0 plan. Phases 1–3 are retained in Git history as unstarted work. v1.1 begins at Phase 4. Optional research was skipped.
+
 ## Requirements
 
 ### Validated
@@ -52,4 +64,4 @@ A qualified client can assess Umar's work from credible evidence and reliably se
 
 At each phase transition, update the active and validated requirements and record new decisions. At each milestone boundary, revisit the core value, scope, and current project context.
 
-*Last updated 2026-12-26 after initialization.*
+*Last updated 2026-12-26 after starting v1.1.*

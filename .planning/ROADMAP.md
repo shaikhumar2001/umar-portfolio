@@ -1,53 +1,55 @@
 # Roadmap: shaikhumar.dev
 
-## v1.0 Freelance portfolio
+## v1.1 Freelance Client Edition
 
-- [ ] **Phase 1: Static foundation and client-facing copy**
-- [ ] **Phase 2: Selected work and portrait**
-- [ ] **Phase 3: Contact and launch verification**
+This milestone supersedes the unstarted v1.0 plan preserved in Git history.
 
-Before closing any phase, record zero browser console errors and zero horizontal overflow at 375px, 768px, and 1280px. Check explicit form labels, the WhatsApp destination, all static form states, and semantic HTML accessibility. See [AGENTS.md](../AGENTS.md).
+- [ ] **Phase 4: Vanilla foundation, positioning and contact**
+- [ ] **Phase 5: Work, stack and About**
+- [ ] **Phase 6: Release verification**
+
+Before closing each phase, record zero browser console errors and zero horizontal overflow at 375px, 768px, and 1280px. Verify semantic HTML, landmark and heading structure, keyboard interaction, focus, explicit field labels, the WhatsApp destination, and loading, confirmed success, and error feedback from the static form. See [AGENTS.md](../AGENTS.md).
 
 ## Phase Details
 
-### Phase 1: Static foundation and client-facing copy
+### Phase 4: Vanilla foundation, positioning and contact
 
-**Goal:** Serve the portfolio from the vanilla entry points, establish canonical metadata, and use verified client-facing copy.
+**Goal:** Preserve the existing blueprint design while improving the site foundation, client positioning and inquiry flow.
 **Depends on:** Nothing
-**Requirements:** SITE-01, SITE-02, COPY-01, CNT-01, CNT-02, CNT-03
+**Requirements:** SITE-03, SITE-04, COPY-02, COPY-03, COPY-04, CNT-04, CNT-05
 **Success Criteria** (what must be TRUE):
 
-1. The page and its behavior load directly from the specified vanilla files, and URL-bearing metadata uses the canonical domain.
-2. The visible copy follows the audience and claim guardrails. Remove existing conflicts with the link policy before this phase closes.
-3. A visitor can open WhatsApp and submit an inquiry with accessible loading, success, and error feedback. Establish the authorized endpoint in this phase so the shared closure gates can pass.
-4. All shared phase gates pass.
+1. The site loads from the three vanilla entry files with the established design, canonical domain, metadata and hosting configuration.
+2. Visitors can navigate the sticky header, understand the four offerings and engagement process, and reach the contact or shipped work sections from the hero.
+3. Visitors can reach the approved contact destinations and submit an inquiry through a configured static endpoint with accessible validation and completion states, including helpful fallback links on failure.
+4. All shared phase verification gates pass.
 
 **Plans:** TBD
 
-### Phase 2: Selected work and portrait
+### Phase 5: Work, stack and About
 
-**Goal:** Give prospective clients accurate examples of Umar's work and show his supplied portrait.
-**Depends on:** Phase 1
-**Requirements:** WORK-01, WORK-02, IMG-01
+**Goal:** Give prospective clients credible work examples, an accurate toolkit and a clear introduction to Umar.
+**Depends on:** Phase 4
+**Requirements:** WORK-03, WORK-04, WORK-05, WORK-06, COPY-05, COPY-06, IMG-02
 **Success Criteria** (what must be TRUE):
 
-1. The two shipped projects have verified descriptions and the approved links.
-2. The two projects in development have visible status and no clickable live URL.
-3. The responsive portrait uses the supplied original with the allowed optimization, framing, and crop.
-4. All shared phase gates pass again.
+1. Both shipped projects link to their approved destinations. Featured cards retain their layout with real screenshots or CSS browser-frame previews.
+2. Private work appears without links, and both in-development projects carry visible status without live URLs.
+3. The technical toolkit and client-facing About copy match the approved brief. The supplied portrait renders clearly across target widths and preserves Umar's likeness.
+4. All shared phase verification gates pass again.
 
 **Plans:** TBD
 
-### Phase 3: Contact and launch verification
+### Phase 6: Release verification
 
-**Goal:** Verify both contact routes and the complete portfolio on the intended release configuration.
-**Depends on:** Phase 2
-**Requirements:** QA-01, QA-02
+**Goal:** Record evidence that the portfolio and both inquiry paths work on the intended release configuration.
+**Depends on:** Phase 5
+**Requirements:** QA-03, QA-04
 **Success Criteria** (what must be TRUE):
 
-1. Opening WhatsApp reaches the intended destination, and a controlled form test verifies loading, confirmed receipt, and a recoverable failure.
-2. The served site passes the shared phase gates at all three target widths, with evidence recorded.
-3. Canonical and social metadata, deployed resources, and host-specific domain configuration agree.
+1. The served release passes the shared phase gates at all three target widths. The portrait renders without distortion.
+2. The approved project and contact links, canonical and social metadata, and host-specific domain configuration work as specified.
+3. A controlled submission verifies loading, endpoint-confirmed success, and recoverable failure. The released files conform to the technology and content guardrails.
 
 **Plans:** TBD
 
@@ -55,6 +57,6 @@ Before closing any phase, record zero browser console errors and zero horizontal
 
 | Phase | Plans Complete | Status | Completed |
 | --- | --- | --- | --- |
-| 1. Static foundation and client-facing copy | 0/TBD | Not started | - |
-| 2. Selected work and portrait | 0/TBD | Not started | - |
-| 3. Contact and launch verification | 0/TBD | Not started | - |
+| 4. Vanilla foundation, positioning and contact | 0/TBD | Not started | - |
+| 5. Work, stack and About | 0/TBD | Not started | - |
+| 6. Release verification | 0/TBD | Not started | - |
