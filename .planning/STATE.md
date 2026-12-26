@@ -57,3 +57,6 @@ Resume file: None
 | # | Description | Date | Commit | Status | Directory |
 |---|---|---|---|---|---|
 | 261226-dr1 | Configure Vercel static deployment | 2026-12-26 | f8b9cea | Complete | [261226-dr1-vercel-static-deployment](quick/261226-dr1-vercel-static-deployment/) |
+| 261226-ezc | Integrate supplied hero and about portraits | 2026-12-26 | 773ea05 | — | .planning/quick/261226-ezc-portraits |
+| 261226-ezd | Capture and integrate Baduku and Sunrise screenshots | 2026-12-26 | 773ea05 | — | .planning/quick/261226-ezd-website-screenshots |
+| 261226-eze | Rename brand to Shaikh Umar | 2026-12-26 | 773ea05 | — | .planning/quick/261226-eze-brand-name |
