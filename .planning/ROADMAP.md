@@ -41,7 +41,10 @@ Plans:
 3. The technical toolkit and client-facing About copy match the approved brief. The supplied portrait renders clearly across target widths and preserves Umar's likeness.
 4. All shared phase verification gates pass again.
 
-**Plans:** TBD
+**Plans:** 1 plan
+
+Plans:
+- [ ] 05-01: Expand the work portfolio and technology stack, integrate the About portrait, and verify the page.
 
 ### Phase 6: Release verification
 
@@ -61,5 +64,5 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 | --- | --- | --- | --- |
 | 4. Vanilla foundation, positioning and contact | 1/1 | Complete    | 2026-12-26 |
-| 5. Work, stack and About | 0/TBD | Not started | - |
+| 5. Work, stack and About | 0/1 | Ready to execute | - |
 | 6. Release verification | 0/TBD | Not started | - |
