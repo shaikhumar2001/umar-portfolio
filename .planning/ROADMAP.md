@@ -24,7 +24,10 @@ Before closing each phase, record zero browser console errors and zero horizonta
 3. Visitors can reach the approved contact destinations and submit an inquiry through a configured static endpoint with accessible validation and completion states, including helpful fallback links on failure.
 4. All shared phase verification gates pass.
 
-**Plans:** TBD
+**Plans:** 1 plan
+
+Plans:
+- [ ] 04-01: Implement and verify the static foundation, SEO and inquiry flow.
 
 ### Phase 5: Work, stack and About
 
@@ -57,6 +60,6 @@ Before closing each phase, record zero browser console errors and zero horizonta
 
 | Phase | Plans Complete | Status | Completed |
 | --- | --- | --- | --- |
-| 4. Vanilla foundation, positioning and contact | 0/TBD | Not started | - |
+| 4. Vanilla foundation, positioning and contact | 0/1 | Ready to execute | - |
 | 5. Work, stack and About | 0/TBD | Not started | - |
 | 6. Release verification | 0/TBD | Not started | - |
