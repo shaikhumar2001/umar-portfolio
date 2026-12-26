@@ -7,7 +7,7 @@
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
-body{margin:0;font:400 1rem/1.65 var(--body);color:var(--ink);background:var(--paper);overflow-x:hidden}
+body{margin:0;font:400 1rem/1.65 var(--body);color:var(--ink);background:var(--paper);overflow-x:hidden;overflow-wrap:anywhere}
 img,svg{max-width:100%}
 a{color:inherit}
 h1,h2,h3{font-family:var(--head);line-height:1.12;margin:0;letter-spacing:-.02em}
